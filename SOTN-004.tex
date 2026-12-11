@@ -9,7 +9,7 @@
 %\input{aglossary.tex}
 %\makeglossaries
 
-\title{Image Quality Improvement Plan}
+\title{Rubin Observatory Image Quality Improvement Plan}
 
 % This can write metadata into the PDF.
 % Update keywords and author information as necessary.
@@ -22,12 +22,10 @@
 % Optional subtitle
 % \setDocSubtitle{A subtitle}
 
-%\input{authors}
-\author{%
-NSF-DOE Vera C. Rubin Observatory
-}
+\input{authors}
 
 \setDocRef{SOTN-004}
+\setDocDOI{10.71929/rubin/17432243}
 \setDocUpstreamLocation{\url{https://github.com/lsst-so/sotn-004}}
 
 \date{\vcsDate}
@@ -48,6 +46,7 @@ We summarize currently known issues, and describe the offline analyses, on-sky e
 % See LPM-51 for version number policy.
 \setDocChangeRecord{%
   \addtohist{1}{2026-06-24}{Initial version.}{Keith Bechtol}
+  \addtohist{2}{2026-12-11}{Add DOI}{Tim Jenness}
 }
 
 
@@ -64,14 +63,14 @@ We summarize currently known issues, and describe the offline analyses, on-sky e
 \section{Introduction}
 
 This technote provides a snapshot of plans as of June 2026 to improve the delivered image quality at the Vera C. Rubin Observatory based on findings from the Early Operations system optimization period.
-The June 2026 timeframe marks a transition from intensive on-sky engineering activity in March-April 2026 towards a more steady-state development cycle, with sustained wide-area pre-LSST observations driven by the Feature Based Scheduler (FBS) on most nights.
+The June 2026 timeframe marks a transition from intensive on-sky engineering activity in March-April 2026 towards a more steady-state development cycle, with sustained wide-area pre-LSST observations driven by the Feature Based Scheduler (FBS) \citep{2026SPIE14151E..0XJ} on most nights.
 Rather than working through a steady backlog on-sky engineering needs, targeted tests are now being performed on designated nights as new capabilities are ready to be validated on sky.
 This is a natural moment to assess the current performance, and to consider strategies for making continued improvements largely \emph{in parallel} with sustained survey-mode observations.
 
-The technote \cite{RTN-122} reports the distribution of demonstrated performance during the Early Operations period from October 2025 through May 2026.
-The image quality from Rubin Observatory has improved substantially since the first on-sky observations with LSSTCam in April 2025, but is not yet consistently meeting design specifications in pre-LSST observations.
+The technote \citeds{RTN-122} reports the distribution of demonstrated performance during the Early Operations period from October 2025 through May 2026.
+The image quality from Rubin Observatory has improved substantially since the first on-sky observations with LSSTCam \citep{10.71929/rubin/2571927} in April 2025, but is not yet consistently meeting design specifications in pre-LSST observations.
 %The plots below illustrate progress from construction-era Science Validation (SV) surveys in June-September 2025 up through the current Early Operations period, represented as distributions of estimates for the instrument contribution to the delivered PSF FWHM.
-While the progress during the Early Operations period is encouraging, and the current delivered image quality will enable many LSST science cases, the performance can still be improved, especially to reduce the ellipticity and to increase the uniformity of the PSF shape across the full field of view.
+While the progress during the Early Operations period is encouraging, and the current delivered image quality will enable many LSST science cases \citep{2019ApJ...873..111I}, the performance can still be improved, especially to reduce the ellipticity and to increase the uniformity of the PSF shape across the full field of view.
 %The PSF ellipticity distribution is not yet meeting the design specification, as shown in the plots below.
 
 The following sections describe planned improvements for the delivered image quality over the next months considering the ensemble of subsystems at the summit facility as well as operational procedures.
